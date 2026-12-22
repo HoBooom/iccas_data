@@ -1,5 +1,6 @@
 import json
 import time
+from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 from set_level import ThetaEngine, level30, BETA_TABLE, TARGET_P
@@ -60,7 +61,7 @@ def prompt_for_answer() -> str:
 
 
 def run_cli(
-    json_path: str = "/Users/hobongs/Desktop/HoBongs_Project/ICCAS/question_temp/quiz_data.json",
+    json_path: str = str(Path(__file__).with_name("quiz_data.json")),
     child_id: str = "child_cli",
     max_questions: Optional[int] = None,
 ) -> None:

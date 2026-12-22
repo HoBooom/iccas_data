@@ -101,5 +101,5 @@ if __name__ == "__main__":
         correct = rand_bern(p)
         res = eng.update(cid, q, correct, t=rand_uniform(1, 6))
         print(f"{step:2d} |   {correct}    | "
-              f"{res['theta']:+} -> {res['next_level']:2d} | "
+              f"{res['theta']:+} -> {res['level_int']:2d} | "
               f"{res['pred_prob']:.2f} | {res['grad']:+.3f}")
